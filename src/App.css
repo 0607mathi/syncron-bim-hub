@@ -1,0 +1,139 @@
+/* Global styles that apply to all sections */
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Common Section Styles */
+.career, .contact {
+  padding: 100px 60px;
+}
+
+.career-wrapper, .contact-wrapper {
+  display: flex;
+  gap: 40px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.career-box, .contact-box {
+  background: #fff;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.career-box:hover, .contact-box:hover {
+  transform: translateY(-5px);
+}
+
+.career-box h3, .contact-box h3 {
+  color: #0072ff;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.career-box ul {
+  line-height: 2;
+  color: #555;
+}
+
+.career-box li, .contact-box p {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.career-box li:last-child, .contact-box p:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .career-box, .contact-box {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .career, .contact {
+    padding: 60px 20px;
+  }
+  
+  .career-wrapper, .contact-wrapper {
+    flex-direction: column;
+  }
+  
+  .career-box, .contact-box {
+    width: 100%;
+    padding: 30px 20px;
+  }
+}
+
+/* Career specific */
+.career {
+  background: linear-gradient(135deg, #f2f6f9 0%, #e8f0f7 100%);
+}
+
+.career h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #0f2027;
+  margin-bottom: 1rem;
+}
+
+/* Contact specific */
+.contact {
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 100%);
+  color: white;
+}
+
+.contact h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.contact-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.contact-box h3 {
+  color: #00c6ff;
+}
+
+.contact-box p {
+  color: rgba(255, 255, 255, 0.9);
+}
